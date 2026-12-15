@@ -6,8 +6,8 @@ Eight seconds of setup, one image: your weekend plans replaced by an incident ch
 """
 import os
 
-LINE = 'Deploying on Friday is just scheduling your weekend with the incident channel.'
-# Gate from the competition rules: entry.txt, 1-140 characters.
+LINE = "Deploying on Friday is just scheduling your weekend with the incident channel."
+# Gate from the competition rules: entry.txt, 1-140 characters, UTF-8.
 GATE = 140
 
 
