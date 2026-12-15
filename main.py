@@ -12,7 +12,7 @@ GATE = 140
 
 
 def write_entry(line, out_dir):
-    """Validate the line against the gate, then write entry.txt."""
+    """Validate the one-liner against the gate, then write entry.txt."""
     text = line.strip()
     if not text:
         raise ValueError("line is empty")
