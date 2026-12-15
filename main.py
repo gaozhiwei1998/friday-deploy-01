@@ -6,6 +6,17 @@ Eight seconds of setup, one image: your weekend plans replaced by an incident ch
 """
 import os
 
+# Why this one-liner is built the way it is:
+# - It reframes a deploy as a calendar decision,
+#   which is exactly what it secretly is.
+# - The incident channel replaces weekend plans in
+#   one image every engineer has lived through.
+# - Scheduling makes the pain self-inflicted, and
+#   self-inflicted is where the sting lives.
+# - No jargon beyond deploy and incident channel,
+#   so the joke lands outside engineering too.
+# - Short enough to quote in the very channel it
+#   warns about, ideally on a Thursday.
 LINE = "Deploying on Friday is just scheduling your weekend with the incident channel."
 # Gate from the competition rules: entry.txt, 1-140 characters, UTF-8.
 GATE = 140
